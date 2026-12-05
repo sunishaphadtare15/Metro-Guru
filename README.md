@@ -13,13 +13,10 @@ Metro-Guru is a journey-aware AI tutor for Pune Metro commuters. Enter your boar
 ## Tech Stack
 - Gemini API (Google AI Studio)
 - Progressive Web App (PWA) with offline caching
-- Google Cloud Run
+- Deployment : Netlify
 
 ## Hackathon
 Built for the **Pre DevFest Pune 2026, Metro Hackathon (Build with Gemini)** . Track: **Education**
 
-## Setup
-Instructions will be added as the project is built.
-
 ## Live Demo
-Cloud Run link will be added at submission.
+https://metro-guru.netlify.app
